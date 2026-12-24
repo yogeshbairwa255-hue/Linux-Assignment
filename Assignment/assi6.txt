@@ -1,0 +1,31 @@
+echo "Enter Age of First Student"
+read a
+echo "Enter Age of Second Student"
+read b
+echo "Enter Age of Third Student"
+read c
+
+if [ $a -gt $b ] && [ $a -gt $c ]
+then
+    eldest=$a
+elif [ $b -gt $a ] && [ $b -gt $c ]
+then
+    eldest=$b
+else
+    eldest=$c
+fi
+
+if [ $a -lt $b ] && [ $a -lt $c ]
+then
+    youngest=$a
+elif [ $b -lt $a ] && [ $b -lt $c ]
+then
+    youngest=$b
+else
+    youngest=$c
+fi
+
+difference=$((eldest-youngest))
+echo "Youngest Age is $youngest"
+echo "Eldest Age is $eldest"
+echo "Difference is $difference"

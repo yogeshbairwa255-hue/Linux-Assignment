@@ -1,0 +1,10 @@
+echo "Enter First Number"
+read a
+echo "Enter Second Number"
+read b
+if [ $a -gt $b ]
+then
+    echo "$a is the largest Number"
+else
+    echo "$b is the largest Number"
+fi
